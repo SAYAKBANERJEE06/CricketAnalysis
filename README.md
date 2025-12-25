@@ -1,3 +1,8 @@
+# Preview
+
+[https://cricket-analysis.vercel.app]
+
+
 # CricSight - Cricket World Cup Analytics
 
 CricSight is a professional-grade Business Intelligence (BI) dashboard designed for the visualization and deep-dive analysis of historical Cricket World Cup data. It features interactive data modeling, player comparison tools, and geospatial venue insights.
